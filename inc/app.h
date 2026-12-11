@@ -3,8 +3,8 @@
 
 typedef enum
 {
-    APP_RX = 0,
-    APP_TX,
+    APP_WIFI_CONTROLLER = 0,
+    APP_BT_TARGET,
 } app_device_t;
 
 void app_identify_device();
