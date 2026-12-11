@@ -11,5 +11,5 @@ idf_component_register(
         # Add header subdirectories under inc/ here as needed (e.g., "../inc/<subdir>")
 
     REQUIRES
-        esp_driver_gpio
+        esp_driver_gpio esp_driver_i2s
 )

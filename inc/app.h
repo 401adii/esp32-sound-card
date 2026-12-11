@@ -8,5 +8,7 @@ typedef enum
 } app_device_t;
 
 void app_identify_device();
+void app_init();
+void app_process(void *param);
 
 #endif // APP_H_
